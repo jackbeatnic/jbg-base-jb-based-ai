@@ -1,0 +1,6 @@
+{
+  "collection_id": "base_jb_based_ai",
+  "repo": "jbg-base-jb-based-ai",
+  "holds": ["promo/base_jb_based_ai/", "promo_banner/base_jb_based_ai/"],
+  "map": "jackbeatnic.github.io: data/board_hosts.json"
+}
